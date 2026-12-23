@@ -1,8 +1,7 @@
 # Virtual Border Surveillance & Identity Simulation
 
 A Streamlit-only synthetic demonstration. It does not use a webcam, real CCTV, real identities, or government databases.
-##URL
-https://virtualsurvillancefkh6pvqshbxuykze99rkwx.streamlit.app/
+
 ## Run locally
 ```bash
 python -m venv .venv
@@ -22,4 +21,7 @@ streamlit run app.py
 - Verified / Manual Review event table
 
 ## Important limitation
-This is a working simulation of the end-to-end workflow, not a trained computer-vision model. The person detection/tracking is procedurally simulated. Nationality is never inferred from a face or appearance; it is displayed only from a fictional credential record.
+This is a working simulation of the end-to-end workflow, not a trained computer-vision model. The person detection/tracking is procedurally simulated. Nationality is never inferred from a face or appearance; it is displayed only from a fictional credential record
+
+##URL
+https://virtualsurvillancefkh6pvqshbxuykze99rkwx.streamlit.app/
